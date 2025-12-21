@@ -15,6 +15,11 @@ Source0:	ftp://ftp.gnome.org/pub/GNOME/sources/libgnomesu/%{url_ver}/%{name}-%{v
 Patch0:		libgnomesu-0.9.5-pam_stack.patch
 Patch1:		libgnomesu-1.0.0-format-strings.patch
 Patch2:		libgnomesu-1.0.0-deprecated.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	intltool
 BuildRequires:	pam-devel
 BuildRequires:	pkgconfig(libgnomeui-2.0)
